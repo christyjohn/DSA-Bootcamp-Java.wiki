@@ -1,6 +1,6 @@
 #### Course started on 17 May 2026
 
-- [x] [Complete Git & GitHub Course](https://youtu.be/apGV9Kg7ics) - **17-May-2026**
+- [x] [Complete Git & GitHub Course](https://youtu.be/apGV9Kg7ics) - _17-May-2026_ ✅
 - [ ] [Introduction to Programming](https://youtu.be/wn49bJOYAZM)
     - [ ] [Types of languages](https://youtu.be/wn49bJOYAZM?t=171)
     - [ ] [Memory management](https://youtu.be/wn49bJOYAZM?t=1488)
