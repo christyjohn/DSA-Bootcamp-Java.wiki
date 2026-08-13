@@ -30,7 +30,7 @@
     - [x] [Input and Output](https://youtu.be/n60Dn0UsbEk?t=1675)
     - [x] [ArrayList Introduction](https://youtu.be/n60Dn0UsbEk?t=4868)
     - [ ] Searching
-        - [ ] [Linear Search](https://youtu.be/_HRA37X8N_Q)
+        - [x] [Linear Search](https://youtu.be/_HRA37X8N_Q) - _13-August-2026_ ✅
         - [ ] [Binary Search](https://youtu.be/f6UU7V3szVw)
         - [ ] [Modified Binary Search](https://youtu.be/f6UU7V3szVw?t=2508)
         - [ ] [Binary Search on 2D Arrays](https://www.youtube.com/watch?v=enI_KyGLYPo)
