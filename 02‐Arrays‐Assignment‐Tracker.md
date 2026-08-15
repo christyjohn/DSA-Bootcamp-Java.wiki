@@ -3,7 +3,7 @@
 ## Submit the following on your Leetcode profile itself.
 
 ### Easy
-1. [x] [Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/)  - _15-August-2026_ ✅ - First Attempt, solved with help from solutions.
+1. - [x] [Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/)  - _15-August-2026_ ✅ - First Attempt, solved with help from solutions.
 2. - [ ] [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/)
 3. - [ ] [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/)
 4. - [ ] [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/)
