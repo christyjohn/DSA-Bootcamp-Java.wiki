@@ -37,8 +37,8 @@
         - [ ] [Binary Search on 2D Arrays](https://www.youtube.com/watch?v=enI_KyGLYPo)
     - [ ] Sorting
         - [ ] [Insertion Sort](https://youtu.be/By_5-RRqVeE)
-        - [ ] [Selection Sort](https://youtu.be/Nd4SCCIHFWk)
-        - [ ] [Bubble Sort](https://youtu.be/F5MZyqRp_IM)
+        - [x] [Selection Sort](https://youtu.be/Nd4SCCIHFWk) - _15-August-2026_ ✅
+        - [x] [Bubble Sort](https://youtu.be/F5MZyqRp_IM) - _15-August-2026_ ✅
         - [ ] [Cyclic Sort](https://youtu.be/JfinxytTYFQ)
         - [ ] [Count Sort](https://youtu.be/FOo820lJV1Y)
         - [ ] [Radix Sort](https://youtu.be/mLi6VQDqAOs)
