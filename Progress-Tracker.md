@@ -32,7 +32,8 @@
     - [ ] Searching
         - [x] [Linear Search](https://youtu.be/_HRA37X8N_Q) - _13-August-2026_ ✅
         - [x] [Binary Search](https://youtu.be/f6UU7V3szVw) - _14-August-2026_ ✅
-        - [ ] [Modified Binary Search](https://youtu.be/f6UU7V3szVw?t=2508)
+        - [x] [Modified Binary Search](https://youtu.be/f6UU7V3szVw?t=2508)
+        - [ ] [Binary Search Interview Questions - Google, Facebook, Amazon](https://www.youtube.com/watch?v=W9QJ8HaRvJQ)
         - [ ] [Binary Search on 2D Arrays](https://www.youtube.com/watch?v=enI_KyGLYPo)
     - [ ] Sorting
         - [ ] [Insertion Sort](https://youtu.be/By_5-RRqVeE)
